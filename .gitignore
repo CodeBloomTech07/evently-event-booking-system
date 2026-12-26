@@ -1,0 +1,29 @@
+# Python
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Secrets
+.env
+*.env
+!.env.example
+cookies.txt
+
+# Node
+node_modules/
+dist/
+
+# Local database backups and temporary files
+*.sql.gz
+*.dump
+*.bak
+
+# OS and editor
+.DS_Store
+.vscode/
+.idea/
+
+# Local-only files
+/backend_code.txt
+/frontend (1)/
