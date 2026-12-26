@@ -38,7 +38,6 @@ The database schema is provided in database/schema.sql.
 - backend/ — Flask application, database connection, and API routes
 - database/ — MariaDB schema
 - frontend-build/ — React frontend source and Vite configuration
-- frontend/dist/ — Built frontend files
 - spa_server.py — Local frontend server
 - requirements.txt — Python dependencies
 
@@ -46,7 +45,7 @@ The database schema is provided in database/schema.sql.
 
 ### 1. Clone the repository
 
-    git clone <YOUR_REPOSITORY_URL>
+    git clone https://github.com/CodeBloomTech07/evently-event-booking-system.git
     cd event-booking-mariadb
 
 ### 2. Create the database
